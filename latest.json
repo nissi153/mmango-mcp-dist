@@ -13,11 +13,11 @@
   "sealed": "gAAAAABqqV9e9UhWDlcot2ymaRnCa9HdqMJEcttcBygq65gtzOh5l_nGckh_Zb7kt4Di7znmsfesvLjyMTCqpZM4uskxeFDus3qXn_7DgSFxuuqgXnBcRJIyvpu4krywcg4R1EdGpD3vCrw-4U3O6Hj3GKKmtiRHjUph7NRbQfNGjLwKGOEb5An5RJynpRIcr_GZIjgHkRrZICHOBS9tr26RaaOYC4ATuPbrCryCjGDCPw6uQFA_Ppdnc1mQMLg9J4pAGInZx-wnXrxtGxJE-NtGtP_Ky-B0vj4rdgC_O84G1j8E0s5oIfJFWFZ_Xga50lazPS8DQbb6Obj-d3B94XVJma-W-SQt8yi_OlTveRAFMexrR2TtTCQgOQp3gbmZbc35yh-uuXKSZaYqvvjCLSom5Du1TXMyGmdMboV0EUaZlYMUhBFsSnM7UZnmhJrDgEKC-cARU5yQ",
   "published_at": "2026-09-16 00:08:14",
   "locked": {
-    "version": "0.2.12",
-    "notes": "쇼핑 소재 찾기가 시간 초과로 안 끝나던 것 — 받은 영상은 다시 안 받고, 도우인 한 편은 TikHub 한 번(45초)만, 찾기 전체 240초 상한",
+    "version": "0.2.13",
+    "notes": "영드·정치·해짤 장면 분석을 agy 대신 claude(Claude Code 로그인)로",
     "app": {
-      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.12/app-0.2.12.zip",
-      "size": 35663089
+      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.13/app-0.2.13.zip",
+      "size": 35721315
     },
     "runtime": {
       "fingerprint": "109c564f52889dd1",
@@ -30,10 +30,10 @@
         "n": 32768,
         "r": 8,
         "p": 1,
-        "salt": "oqPYRAbGmO4rVBeAbjUx1A=="
+        "salt": "aip96apPQngjQli2C+NI3A=="
       },
-      "token": "gAAAAABq-GDvv9bxs8Wm-PR0sH5E7l06W4Nc8acdGcK7h0LoC0l1_l8gAUOGfO02ex7Vpi6fvSyuGEEGuQ_Rl-YfDj2uwmSv6bexSS3Ry3IcJbCHkRvSY5K9QngD_RC9B19O7KLFVZAnKkGJa8fSjflTJDIFsEtRCPTeuefKKCGpY7xZ4UQDoUi1RZRaTjO-U1nhN-RKbzXyV_vtyNLfZXCatvk6DCNFA2Su66TOmJBRuopDk3hCrVULLg1punfpntDxeiKRW_QgZrJ8ewVtdsPyU_frZpH0_Ti_ZolLJ1h0YA1GrfIVjcw4F8neDNhO6K5BScPZpVvdiuOArPZAwbY936rB6O_7iQXkTk7d3s5fztwWAgiFYmQ51szVjNLvSpZFgIIf9nWZsWjtSYADL15XmIGShlvhy8n3eiQz-Un_N1rqN2wQsNVl8m-aW-lvIvxsXVi6S9DF"
+      "token": "gAAAAABrMn0DZzEWvnn345XMW6WP_KocI3IW_UO5JAaew2H0J2csR0ZwyMY1xtRmEfgb8DRcNaxM8ozLNw2KSe2hd-k6cvo2tiabLpP1MK1drWLHpHsETUqKMAyQK8HK3UXf0tZaHGnYvQ623C27eJkqD6QU8YirSmKsmiR2penSMbjTyKDkZyCKhSeZ-QDbHgDUnc-TbqlquuUaEtbABdAasR7mOay2HW3-31DIX_VvN3__tT2Lo8Qdqpgu69OZLGtTX8KAwZ23hj5WnbfNbn0HIqlpCNYJe-woArq1ct0ZAmm0ih1YMBBJTlAfWN4pS8tUo3QvNxvLe07WU9z4J1zLXXi2_6ePeajzSo9-7u9ski3ENurogiE76rdeasD3VK_63s0jEpIqQcSCoZsD9gwVATAlgtKPOF8OorLmNpfYUrFaEBj8agBSlZYBC9hDASWl-ewHCo9D"
     },
-    "published_at": "2026-11-14 22:23:59"
+    "published_at": "2026-12-29 00:15:14"
   }
 }
