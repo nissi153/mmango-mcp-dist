@@ -13,11 +13,11 @@
   "sealed": "gAAAAABqqV9e9UhWDlcot2ymaRnCa9HdqMJEcttcBygq65gtzOh5l_nGckh_Zb7kt4Di7znmsfesvLjyMTCqpZM4uskxeFDus3qXn_7DgSFxuuqgXnBcRJIyvpu4krywcg4R1EdGpD3vCrw-4U3O6Hj3GKKmtiRHjUph7NRbQfNGjLwKGOEb5An5RJynpRIcr_GZIjgHkRrZICHOBS9tr26RaaOYC4ATuPbrCryCjGDCPw6uQFA_Ppdnc1mQMLg9J4pAGInZx-wnXrxtGxJE-NtGtP_Ky-B0vj4rdgC_O84G1j8E0s5oIfJFWFZ_Xga50lazPS8DQbb6Obj-d3B94XVJma-W-SQt8yi_OlTveRAFMexrR2TtTCQgOQp3gbmZbc35yh-uuXKSZaYqvvjCLSom5Du1TXMyGmdMboV0EUaZlYMUhBFsSnM7UZnmhJrDgEKC-cARU5yQ",
   "published_at": "2026-09-16 00:08:14",
   "locked": {
-    "version": "0.2.13",
-    "notes": "영드·정치·해짤 장면 분석을 agy 대신 claude(Claude Code 로그인)로",
+    "version": "0.2.14",
+    "notes": "정치 쇼츠: 기본을 뉴스 화면만으로 바꿨습니다(Flow 주소를 묻지 않음). AI 삽화는 요청할 때만 넣습니다.",
     "app": {
-      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.13/app-0.2.13.zip",
-      "size": 35721315
+      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.14/app-0.2.14.zip",
+      "size": 35726804
     },
     "runtime": {
       "fingerprint": "109c564f52889dd1",
@@ -30,10 +30,10 @@
         "n": 32768,
         "r": 8,
         "p": 1,
-        "salt": "aip96apPQngjQli2C+NI3A=="
+        "salt": "wqHE2aU+o/p3i17pD8pxCw=="
       },
-      "token": "gAAAAABrMn0DZzEWvnn345XMW6WP_KocI3IW_UO5JAaew2H0J2csR0ZwyMY1xtRmEfgb8DRcNaxM8ozLNw2KSe2hd-k6cvo2tiabLpP1MK1drWLHpHsETUqKMAyQK8HK3UXf0tZaHGnYvQ623C27eJkqD6QU8YirSmKsmiR2penSMbjTyKDkZyCKhSeZ-QDbHgDUnc-TbqlquuUaEtbABdAasR7mOay2HW3-31DIX_VvN3__tT2Lo8Qdqpgu69OZLGtTX8KAwZ23hj5WnbfNbn0HIqlpCNYJe-woArq1ct0ZAmm0ih1YMBBJTlAfWN4pS8tUo3QvNxvLe07WU9z4J1zLXXi2_6ePeajzSo9-7u9ski3ENurogiE76rdeasD3VK_63s0jEpIqQcSCoZsD9gwVATAlgtKPOF8OorLmNpfYUrFaEBj8agBSlZYBC9hDASWl-ewHCo9D"
+      "token": "gAAAAABrM7aW4mgGo4xN3VllmDQrp5PAZn1HXEHuafBURV6J0HCdb8brNSRWmaFhgbWjLJld6xK0J9sOD3uLnjxuKaKWJCAdhJ98QIufhKSoxKO7Ch0ioofog3gVcwCcVhpbdi3cwEQHu4ME7GnxJsyjJeQmSRe_RDSPKgVYulb-bgPLI3WJeKOdt5Zb5PWdUjGvJwS9n8r344anTqWNTyvfSrmz7-ySoRZg-wxFuKfdYW92Yk4apqzsyuKtbM1vyeT1qhLcUJCQn-zVAPwIpgEyhFOTUB8T7DFOhAtNYf2umJyvKoCE8x9MiyIxhDgzKS0yzbi8ZVmSYPuTHZ9sNLv7li5DAkE6zkYxsRBZEpciHFECd9Rphebaye4Lp8FFQ21TI4znItljN5kmbXCS4cMRWnRGvAaIe5xt9dCezbvruivBBPhHHAiB4mO0qdOmMjeGB_2c-JnY"
     },
-    "published_at": "2026-12-29 00:15:14"
+    "published_at": "2026-12-29 22:33:10"
   }
 }
