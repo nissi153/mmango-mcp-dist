@@ -13,11 +13,11 @@
   "sealed": "gAAAAABqqV9e9UhWDlcot2ymaRnCa9HdqMJEcttcBygq65gtzOh5l_nGckh_Zb7kt4Di7znmsfesvLjyMTCqpZM4uskxeFDus3qXn_7DgSFxuuqgXnBcRJIyvpu4krywcg4R1EdGpD3vCrw-4U3O6Hj3GKKmtiRHjUph7NRbQfNGjLwKGOEb5An5RJynpRIcr_GZIjgHkRrZICHOBS9tr26RaaOYC4ATuPbrCryCjGDCPw6uQFA_Ppdnc1mQMLg9J4pAGInZx-wnXrxtGxJE-NtGtP_Ky-B0vj4rdgC_O84G1j8E0s5oIfJFWFZ_Xga50lazPS8DQbb6Obj-d3B94XVJma-W-SQt8yi_OlTveRAFMexrR2TtTCQgOQp3gbmZbc35yh-uuXKSZaYqvvjCLSom5Du1TXMyGmdMboV0EUaZlYMUhBFsSnM7UZnmhJrDgEKC-cARU5yQ",
   "published_at": "2026-09-16 00:08:14",
   "locked": {
-    "version": "0.2.14",
-    "notes": "정치 쇼츠: 기본을 뉴스 화면만으로 바꿨습니다(Flow 주소를 묻지 않음). AI 삽화는 요청할 때만 넣습니다.",
+    "version": "0.2.15",
+    "notes": "AI 그림·영상은 구글 Flow 로만 만든다 — EvoLink·Codex 이미지 생성을 없앰. 설치 매뉴얼 2개(클로드 데스크탑·VSCode 터미널) 추가",
     "app": {
-      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.14/app-0.2.14.zip",
-      "size": 35726804
+      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.15/app-0.2.15.zip",
+      "size": 35523000
     },
     "runtime": {
       "fingerprint": "109c564f52889dd1",
@@ -30,10 +30,10 @@
         "n": 32768,
         "r": 8,
         "p": 1,
-        "salt": "wqHE2aU+o/p3i17pD8pxCw=="
+        "salt": "5Zl40+URvOwy6QsQwKB8og=="
       },
-      "token": "gAAAAABrM7aW4mgGo4xN3VllmDQrp5PAZn1HXEHuafBURV6J0HCdb8brNSRWmaFhgbWjLJld6xK0J9sOD3uLnjxuKaKWJCAdhJ98QIufhKSoxKO7Ch0ioofog3gVcwCcVhpbdi3cwEQHu4ME7GnxJsyjJeQmSRe_RDSPKgVYulb-bgPLI3WJeKOdt5Zb5PWdUjGvJwS9n8r344anTqWNTyvfSrmz7-ySoRZg-wxFuKfdYW92Yk4apqzsyuKtbM1vyeT1qhLcUJCQn-zVAPwIpgEyhFOTUB8T7DFOhAtNYf2umJyvKoCE8x9MiyIxhDgzKS0yzbi8ZVmSYPuTHZ9sNLv7li5DAkE6zkYxsRBZEpciHFECd9Rphebaye4Lp8FFQ21TI4znItljN5kmbXCS4cMRWnRGvAaIe5xt9dCezbvruivBBPhHHAiB4mO0qdOmMjeGB_2c-JnY"
+      "token": "gAAAAABrNIW92tSIDiqgMDkA_-Yjj82_a3Eemt9dYG_2_vuMjuYR_BTlef7DaA_v_ftf2RZVmjXSRaODbS2nwRzKkeoCxV0gv7JXhDmz7MCgzlGvKG1kJDCJ3WZlkyj1CD2qqP5W1jMdYon-q4Kymi3QX8uWHIiY2cRF2g-Zy_fuHaktPlpaDWjEmR2eBWZ4F2YJefgfjwmFO_q3ydfnqdxQ-Xhr1g5xS-M62PV8mCuFa90ZlqaneLpDtQsWl8bSNkWlGcnbQCD90c5ztso_WfNrfOtGSqGsX0pWjxX5vHQXHe1E4TPD5tYtih7riPExQnsaw8EjTu4lt_QJTQ0xrYo2O3PhwK7o64EllphgnOjZan7QPWvlPumTu6vfl9dtobph0pbj5AuazzddGe_xSc5lcEV5bD6aTduzNaFpcHR5RlSasX_kId95D0iwfxkaIE9XI_NVlU1b"
     },
-    "published_at": "2026-12-29 22:33:10"
+    "published_at": "2026-12-30 13:17:00"
   }
 }
