@@ -13,11 +13,11 @@
   "sealed": "gAAAAABqqV9e9UhWDlcot2ymaRnCa9HdqMJEcttcBygq65gtzOh5l_nGckh_Zb7kt4Di7znmsfesvLjyMTCqpZM4uskxeFDus3qXn_7DgSFxuuqgXnBcRJIyvpu4krywcg4R1EdGpD3vCrw-4U3O6Hj3GKKmtiRHjUph7NRbQfNGjLwKGOEb5An5RJynpRIcr_GZIjgHkRrZICHOBS9tr26RaaOYC4ATuPbrCryCjGDCPw6uQFA_Ppdnc1mQMLg9J4pAGInZx-wnXrxtGxJE-NtGtP_Ky-B0vj4rdgC_O84G1j8E0s5oIfJFWFZ_Xga50lazPS8DQbb6Obj-d3B94XVJma-W-SQt8yi_OlTveRAFMexrR2TtTCQgOQp3gbmZbc35yh-uuXKSZaYqvvjCLSom5Du1TXMyGmdMboV0EUaZlYMUhBFsSnM7UZnmhJrDgEKC-cARU5yQ",
   "published_at": "2026-09-16 00:08:14",
   "locked": {
-    "version": "0.2.16",
-    "notes": "3D공학 쇼츠를 1분 전용으로, Flow Kit 을 EvoLink(말할 때만)로 바꾸고 가장 저렴한 모델로, 두 번 과금 방지",
+    "version": "0.2.17",
+    "notes": "성우는 Typecast 가 기본, 한 편에 목소리가 섞이지 않게(동시 요청 상한에 맞춰 기다림), 제작 기록에 성우 이름",
     "app": {
-      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.16/app-0.2.16.zip",
-      "size": 35470451
+      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.17/app-0.2.17.zip",
+      "size": 35503908
     },
     "runtime": {
       "fingerprint": "109c564f52889dd1",
@@ -30,10 +30,10 @@
         "n": 32768,
         "r": 8,
         "p": 1,
-        "salt": "SPL643DhYcK9Og3frpBzJA=="
+        "salt": "9Zqg+BoecWvFUX+L3pT0sw=="
       },
-      "token": "gAAAAABrNREfkQSTgJ0mG8LKW96vIq_nympLVW8gzYB_Aot8Iq0VgoPTiExlcppYN0PeSj-9a6kmNm0Y74izUVMNOiRoXw6GOx_vdVQ4nDGrDQhBGGvRwfJSUS3l-ZPcAIwHreAHLbZl_0q-1tdknEcgIbyvuSPkpOQ-iFecEnR2I52-1irVdHZ3pCKoM2zYbvDBc2aEaTgnVb69SB0dITMXHH3a5HXcSVn0Ju9oVLOKZazNaHPlljNX68W_sP0Il-UIWHEYMKRFaVcM62LnlouVID6jNnWiR8122vO08A7o30yRWQ5j5iprrY6-NsbcnU2kjf2mmjhRo2hfrUthvXWAdXqyUKuBtwXgPu1iGNt2GX2ZlckQA3AkbDP4YxujlEngKtz_udSnhnl9UB9LcSvitObJIJUTAfc48ZyUo7Pa1fWIgO-F2Yo58R1yBnqlVzv8TN8MBvSb"
+      "token": "gAAAAABrNWHIiEd1h1HKO7_GLG19tKNd2HF0c9ia3EPGkLsRYXDh2Qq0OjVb8IqrxT8fJbRJJ-yMOXDIit1ltNH1vGEpXnC_d2S8D_Q1pbpQYczQXSzoEv23Kt-lDmLdpcCWBMbQyZBPbvWkLApyr5mDPxodujapfgNn5t3hIyAFAzeGVgJbqXI9IReX7FrMolO__ahktOnBw7bMtMseneld0BXNofCvEUMMyoWV8DffVDMIVXQh922U7rwWZovo7G-vesavVcJNeXwA9olYKA0EGu8V8fdN4Q16MX1KC071zkSclEf5gA8veZzKaakIDv8WGEk6sCOR4YHfEJ9C_llDC_sIVJnOCmF3AuXgjkN0APuyZ5n0Mm-PTl9yunqs_T2JVox-SFKb5VwE_uH6T1dFMNEc5TlEoHJjwXgpaoMWDMHjAHbKt-tu03x5l0N9Lv7ilOT1HmNk"
     },
-    "published_at": "2026-12-30 23:11:42"
+    "published_at": "2026-12-31 04:55:52"
   }
 }
