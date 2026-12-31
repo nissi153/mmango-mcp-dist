@@ -13,11 +13,11 @@
   "sealed": "gAAAAABqqV9e9UhWDlcot2ymaRnCa9HdqMJEcttcBygq65gtzOh5l_nGckh_Zb7kt4Di7znmsfesvLjyMTCqpZM4uskxeFDus3qXn_7DgSFxuuqgXnBcRJIyvpu4krywcg4R1EdGpD3vCrw-4U3O6Hj3GKKmtiRHjUph7NRbQfNGjLwKGOEb5An5RJynpRIcr_GZIjgHkRrZICHOBS9tr26RaaOYC4ATuPbrCryCjGDCPw6uQFA_Ppdnc1mQMLg9J4pAGInZx-wnXrxtGxJE-NtGtP_Ky-B0vj4rdgC_O84G1j8E0s5oIfJFWFZ_Xga50lazPS8DQbb6Obj-d3B94XVJma-W-SQt8yi_OlTveRAFMexrR2TtTCQgOQp3gbmZbc35yh-uuXKSZaYqvvjCLSom5Du1TXMyGmdMboV0EUaZlYMUhBFsSnM7UZnmhJrDgEKC-cARU5yQ",
   "published_at": "2026-09-16 00:08:14",
   "locked": {
-    "version": "0.2.17",
-    "notes": "성우는 Typecast 가 기본, 한 편에 목소리가 섞이지 않게(동시 요청 상한에 맞춰 기다림), 제작 기록에 성우 이름",
+    "version": "0.2.18",
+    "notes": "쇼핑 프리셋의 상품 정보·후기를 Claude in Chrome 으로만 읽음 · 후기 전문 읽기 · 최근 본 상품·광고가 후기에 섞이지 않게",
     "app": {
-      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.17/app-0.2.17.zip",
-      "size": 35503908
+      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.18/app-0.2.18.zip",
+      "size": 35519058
     },
     "runtime": {
       "fingerprint": "109c564f52889dd1",
@@ -30,10 +30,10 @@
         "n": 32768,
         "r": 8,
         "p": 1,
-        "salt": "9Zqg+BoecWvFUX+L3pT0sw=="
+        "salt": "49mzKI4BDMN+IX4TeKrRfw=="
       },
-      "token": "gAAAAABrNWHIiEd1h1HKO7_GLG19tKNd2HF0c9ia3EPGkLsRYXDh2Qq0OjVb8IqrxT8fJbRJJ-yMOXDIit1ltNH1vGEpXnC_d2S8D_Q1pbpQYczQXSzoEv23Kt-lDmLdpcCWBMbQyZBPbvWkLApyr5mDPxodujapfgNn5t3hIyAFAzeGVgJbqXI9IReX7FrMolO__ahktOnBw7bMtMseneld0BXNofCvEUMMyoWV8DffVDMIVXQh922U7rwWZovo7G-vesavVcJNeXwA9olYKA0EGu8V8fdN4Q16MX1KC071zkSclEf5gA8veZzKaakIDv8WGEk6sCOR4YHfEJ9C_llDC_sIVJnOCmF3AuXgjkN0APuyZ5n0Mm-PTl9yunqs_T2JVox-SFKb5VwE_uH6T1dFMNEc5TlEoHJjwXgpaoMWDMHjAHbKt-tu03x5l0N9Lv7ilOT1HmNk"
+      "token": "gAAAAABrNeNjlvZ2MhRj8YIO--3fspaCjtPEZWlL8pkrad672Lwh8BAHjLCyu1rH0fn_cPIguIwdhkrq99Hr7APM2Pk73fd3GI3rFsCGUhplOi5LaU-T5hzU1JY-ZScRsjZECt2YmHBiqSzrWu9LReV1ZeIkSbPi-kVs5dyG9c3Fk-1Gsi0UtF8XONpuKYUIGPMAcswZQWxtNjljOZxAlHYCv9vwVx6iQ7lepdlpqrfWVKfyFfuFuzIyTEf24LjoEdwTKnPIEsLxlu25p-IwXTYsm0qpSLyPv0PjoxoETZctTZGLuOqSjrHjRAfhqqbTEJu0Iw61MBoB10F-T94KO6Id6_Dpn27QaV5RaMsdX8acJLYDpgOZob_rLCQWnj5rNN5P6MA42BJJ2s8rRYn1-JDsOCnhAISOFY_FwU3pUn8S_YvZweuKaumHjOsz34SZdhdIBBL5PFyV"
     },
-    "published_at": "2026-12-31 04:55:52"
+    "published_at": "2026-12-31 14:08:50"
   }
 }
