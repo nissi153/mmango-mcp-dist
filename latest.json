@@ -13,11 +13,11 @@
   "sealed": "gAAAAABqqV9e9UhWDlcot2ymaRnCa9HdqMJEcttcBygq65gtzOh5l_nGckh_Zb7kt4Di7znmsfesvLjyMTCqpZM4uskxeFDus3qXn_7DgSFxuuqgXnBcRJIyvpu4krywcg4R1EdGpD3vCrw-4U3O6Hj3GKKmtiRHjUph7NRbQfNGjLwKGOEb5An5RJynpRIcr_GZIjgHkRrZICHOBS9tr26RaaOYC4ATuPbrCryCjGDCPw6uQFA_Ppdnc1mQMLg9J4pAGInZx-wnXrxtGxJE-NtGtP_Ky-B0vj4rdgC_O84G1j8E0s5oIfJFWFZ_Xga50lazPS8DQbb6Obj-d3B94XVJma-W-SQt8yi_OlTveRAFMexrR2TtTCQgOQp3gbmZbc35yh-uuXKSZaYqvvjCLSom5Du1TXMyGmdMboV0EUaZlYMUhBFsSnM7UZnmhJrDgEKC-cARU5yQ",
   "published_at": "2026-09-16 00:08:14",
   "locked": {
-    "version": "0.2.18",
-    "notes": "쇼핑 프리셋의 상품 정보·후기를 Claude in Chrome 으로만 읽음 · 후기 전문 읽기 · 최근 본 상품·광고가 후기에 섞이지 않게",
+    "version": "0.2.19",
+    "notes": "수강생(starter) 등급이 쇼츠 프리셋 8종을 모두 쓸 수 있게 넓힘. 롱폼은 우수생(pro) 등급",
     "app": {
-      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.18/app-0.2.18.zip",
-      "size": 35519058
+      "url": "https://github.com/nissi153/mmango-mcp-dist/releases/download/v0.2.19/app-0.2.19.zip",
+      "size": 35527731
     },
     "runtime": {
       "fingerprint": "109c564f52889dd1",
@@ -30,10 +30,10 @@
         "n": 32768,
         "r": 8,
         "p": 1,
-        "salt": "49mzKI4BDMN+IX4TeKrRfw=="
+        "salt": "cWVndtQni2K6jGYiy001nQ=="
       },
-      "token": "gAAAAABrNeNjlvZ2MhRj8YIO--3fspaCjtPEZWlL8pkrad672Lwh8BAHjLCyu1rH0fn_cPIguIwdhkrq99Hr7APM2Pk73fd3GI3rFsCGUhplOi5LaU-T5hzU1JY-ZScRsjZECt2YmHBiqSzrWu9LReV1ZeIkSbPi-kVs5dyG9c3Fk-1Gsi0UtF8XONpuKYUIGPMAcswZQWxtNjljOZxAlHYCv9vwVx6iQ7lepdlpqrfWVKfyFfuFuzIyTEf24LjoEdwTKnPIEsLxlu25p-IwXTYsm0qpSLyPv0PjoxoETZctTZGLuOqSjrHjRAfhqqbTEJu0Iw61MBoB10F-T94KO6Id6_Dpn27QaV5RaMsdX8acJLYDpgOZob_rLCQWnj5rNN5P6MA42BJJ2s8rRYn1-JDsOCnhAISOFY_FwU3pUn8S_YvZweuKaumHjOsz34SZdhdIBBL5PFyV"
+      "token": "gAAAAABrORIATEu6YjjngyxH5YInOOogUKC-ACfq2BmA5X54pgOjktQUybRVeulUUV-3h9jfCIEn79coBE2FoLyMWYZNIsT4JHeFDH2PhtRimGim8YopElGE1_vpp9nj7vdxW1Y-k7StdmAW_6v3IArKlETuOO2BXdI-xSgd-uTr6MUNw-2ZUmmnJqBGqRjHo7Pmc1NQCL69rnpGkpy056dIGfzbK5hozax2NEy_PJ5NY64qrORelEyBdWwyDyeIBUx-LNqbhzYcxiFuOZ22RsUnyoD72YtZ7xTMdX5eojgnJDDEgC9ht4J61Kyyd3DAZWUE5M1Q52TCYRgN7zhfBw4kGKnXbULFFR_qH3O3nqvgcJ50u4lnNwUoqJtCe60ImTdGJkJHzo_VIfw9sixfT9y1CTXjGol5h0-ZrGoQst1LQP4Uti3VeixMQoMIp_gTltwL9QdbEcgh"
     },
-    "published_at": "2026-12-31 14:08:50"
+    "published_at": "2027-01-03 00:04:31"
   }
 }
